@@ -1,0 +1,23 @@
+GENERAL CITY HOSPITAL
+123 Main Street, Springfield
+Itemized Statement
+
+Patient: Jane Doe
+Date of Service: 03/14/2026
+Provider: Dr. A. Smith, MD
+
+DESCRIPTION                                  CODE      QTY   UNIT PRICE   TOTAL
+Emergency Room Visit - Level 3               99283     1     $650.00      $650.00
+Complete Blood Count (CBC)                   85025     1     $185.00      $185.00
+Basic Metabolic Panel                        80048     1     $210.00      $210.00
+Chest X-Ray                                  71046     1     $95.00       $95.00
+IV Fluids Administration                     96360     1     $175.00      $175.00
+IV Saline Bag (supply)                       J7030     6     $45.00       $270.00
+Acetaminophen 500mg (per dose)                J8499    1     $38.00       $38.00
+EKG/ECG                                      93000     1     $65.00       $65.00
+Physician Professional Fee                   99213     1     $310.00      $310.00
+Facility Fee                                 FAC-01    1     $2,400.00    $2,400.00
+Complete Blood Count (CBC)                   85025     1     $185.00      $185.00
+Wound Care/Dressing                          97597     1     $60.00       $60.00
+
+TOTAL BILLED: $4,643.00

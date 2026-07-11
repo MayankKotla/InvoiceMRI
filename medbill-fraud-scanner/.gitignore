@@ -1,0 +1,26 @@
+# Node / frontend
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+npm-debug.log*
+
+# Python / backend
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploaded/generated artifacts (never commit real bills)
+backend/uploads/
+backend/reports/
+*.pdf
+!docs/*.pdf
